@@ -17,5 +17,7 @@
 
 ## tmux
 
+1. tmux をインストール [参考URL](https://wiki.archlinux.jp/index.php/Tmux)
+2. ln -s ~/.tmux.conf ~/dotfiles/.tmux.conf
 
 ~/.tmux.confの設定をここに記載する
